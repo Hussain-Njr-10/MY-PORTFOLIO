@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Hire Me</title>
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      background: #ececff;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+    #contact-links {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 32px;
+      background: #f7f7fb;
+      border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(117,90,237,0.12);
+      text-align: center;
+    }
+    #contact-links h1 {
+      font-size: 2rem;
+      color: #755aed;
+      margin-bottom: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    #contact-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    #contact-links li {
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    #contact-links a {
+      text-decoration: none;
+      width: 100%;
+      display: block;
+    }
+    #contact-links .btn {
+      width: 100%;
+      max-width: 340px;
+      height: 46px;
+      border-radius: 23px;
+      color: #755aed;
+      background-color: #ececff;
+      border: 2px solid #755aed;
+      font-weight: 600;
+      font-size: 1.08rem;
+      box-shadow: 0 1px 7px rgba(117,90,237,0.09);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 auto;
+      transition: all 0.3s linear;
+      cursor: pointer;
+    }
+    #contact-links .btn:hover,
+    #contact-links .btn:focus {
+      background-color: #755aed;
+      color: #ececff;
+      border: none;
+      outline: none;
+      box-shadow: 0 2px 12px rgba(117,90,237,0.18);
+    }
+    #contact-links i {
+      font-size: 1.3rem;
+      vertical-align: middle;
+      color: inherit;
+    }
+    @media (max-width: 600px) {
+      #contact-links {
+        padding: 12px;
+      }
+      #contact-links h1 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+      #contact-links .btn {
+        font-size: 1rem;
+        height: 38px;
+        width: 96%;
+        max-width: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="contact-links">
+    <h1>Contact & Hire Me</h1>
+    <ul>
+      <li>
+        <a href="mailto:youremail@example.com" target="_blank" rel="noopener noreferrer">
+          <button class="btn">
+            <i class="fa-solid fa-envelope" style="margin-right: 8px;"></i> Email Me
+          </button>
+        </a>
+      </li>
+      <li>
+        <a href="https://wa.me/911234567890" target="_blank" rel="noopener noreferrer">
+          <button class="btn">
+            <i class="fa-brands fa-whatsapp" style="margin-right: 8px;"></i> WhatsApp
+          </button>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/yourprofile/" target="_blank" rel="noopener noreferrer">
+          <button class="btn">
+            <i class="fa-brands fa-linkedin" style="margin-right: 8px;"></i> LinkedIn
+          </button>
+        </a>
+      </li>
+      <li>
+        <a href="/your-resume.pdf" download>
+          <button class="btn">
+            <i class="fa-solid fa-file-arrow-down" style="margin-right: 8px;"></i> Download Resume
+          </button>
+        </a>
+      </li>
+    </ul>
+  </div>
+</body>
+</html>
