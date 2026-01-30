@@ -3,8 +3,14 @@ import './Projects.css';
 
 function Projects() {
   const [projects] = useState([
-    { id: 1, title: "Portfolio Website", desc: "React se bana personal portfolio.", link: "https://your-portfolio-link.com" },
-    { id: 2, title: "Weather App", desc: "Weather API use karke real-time data.", link: "https://your-weather-app-link.com" },
+    { id: 1, title: "Portfolio Website", desc: "My personal portfolio.", link: "https://your-portfolio-link.com" },
+    { id: 2, title: "Weather App", desc: "Using Weather API fetching real-time data.", link: "https://tourmaline-salamander-b93fba.netlify.app" },
+    { id: 3, title: "Swiggy Clone", desc: "Swiggy Clone using my skills.", link: "https://graceful-scone-8e75fe.netlify.app/" },
+    { id: 4, title: "Calculator Website", desc: "My Calcultor Using JS.", link: "https://beautiful-tanuki-6d04c6.netlify.app/" },
+    { id: 5, title: "Intro Card.", desc: "An Introducction Card With Media Links.", link: "https://joyful-capybara-c3398f.netlify.app/" },
+    { id: 6, title: "Chai And Culture", desc: "This landing page is my assignment for a start-up brand.", link: "https://chaiculture.netlify.app/" },
+    { id: 7, title: "Therapist Personal Webpage", desc: "This page is my assignment for an agency.", link: "https://drmayareynoldspsyd.netlify.app/" }
+
   ]);
 
   return (
